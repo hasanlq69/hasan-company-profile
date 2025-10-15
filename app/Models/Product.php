@@ -16,4 +16,9 @@ class Product extends Model
         'tagline',
         'name',
     ];
+
+    public function appointments()
+    {
+        return $this->hasMany(Appointment::class);
+    }
 }

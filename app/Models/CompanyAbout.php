@@ -15,4 +15,9 @@ class CompanyAbout extends Model
         'thumbnail',
         'type',
     ];
+
+    public function keypoints()
+    {
+        return $this->hasMany(CompanyKeypoint::class);
+    }
 }
